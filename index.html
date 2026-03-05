@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Crazy Restaurant</title>
+  <style>
+    body {
+      background-color: #fdf5e6;
+      color: #333;
+      width: 600px;
+      margin: auto;
+    }
+
+    #header-img {
+      width: 150px;
+    }
+
+    h1 {
+      color: #d2691e;
+    }
+
+    nav a {
+      color: #d2691e;
+      font-size: 20px;
+    }
+
+    article img {
+      width: 100px;
+    }
+
+    article h3 {
+      color: #2e8b57;
+    }
+
+    input[type="number"] {
+      width: 50px;
+    }
+
+    textarea {
+      width: 300px;
+    }
+
+    input[type="submit"] {
+      background-color: #2e8b57;
+      color: white;
+      width: 200px;
+      font-size: 18px;
+    }
+
+    footer {
+      color: #888;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img id="header-img" width="200" alt="Logo" src="https://imgs.search.brave.com/lPd3KeuQIOUPjsNm3nl32OXtICNuRdw9-7F1ECYevOY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS12ZWN0/b3IvdW5pcXVlLXJl/c3RhdXJhbnQtbG9n/by1kZXNpZ24tdmVj/dG9yXzEwMDM2MTkt/MTAxLmpwZz9zZW10/PWFpc19oeWJyaWQm/dz03NDAmcT04MA">
+    <h1>Crazy Restaurant</h1>
+    <nav>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#order-form">Place Your Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>Menu</h2>
+      <article>
+        <img width="100" src="https://imgs.search.brave.com/7IBqFMX8IysZDFQhjCOE8vYeAlfL60dG2T5f1Xmuc8o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTEv/NjAwLzYwNy9zbWFs/bC9mcmllZC1vbWVs/ZXR0ZS1pbi1hLXBh/bi1icmVha2Zhc3Qt/d2l0aC1zY3JhbWJs/ZWQtZWdncy1waG90/by5qcGc" alt="omelette">
+        <h3>Omelette</h3>
+        <p>Delicious farm eggs. <i>$10.00</i></p>
+      </article>
+      
+      <article>
+        <img width="100" src="https://imgs.search.brave.com/_tzmABqCEztuLpVHhyfRBBpb_apqDFVexn8vtwbCAao/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjAv/ODE5LzQxNy9zbWFs/bC9hLWdvbGRlbi1i/cm93bi1jcmlzcHkt/d2FmZmxlLXdpdGgt/YS1ncmlkLXBhdHRl/cm4tcG5nLnBuZw" alt="waffleImg">
+        <h3>Waffle</h3>
+        <p>Crispy golden waffles. <i>$8.50</i></p>
+      </article>
+
+      <article>
+        <img width="100" src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="burger">
+        <h3>Crazy Burger</h3>
+        <p>Our classic house burger. <i>$12.00</i></p>
+      </article>
+
+      <br><hr style="width: 100%;"><br>
+    </section>
+
+    <section id="order-form">
+      <h2>Place Your Order</h2>
+      <form>
+        <div>
+          <label for="burguer">Burguers</label>
+          <input type="number" id="burguer" name="burguer" min="0" value="0">
+        </div>
+
+        <div>
+          <label for="fries">Fries</label>
+          <input type="number" id="fries" name="fries" min="0" value="0">
+        </div>
+
+        <div>
+          <label for="juice">Juice</label>
+          <input type="number" id="juice" name="juice" min="0" value="0">
+        </div>
+
+        <div>
+          <p><strong><i>Add on:</i></strong></p>
+          <input type="checkbox" id="extracheese" name="extracheese">
+          <label for="extracheese" style="display: inline;">Extra Cheese</label><br>
+          <input type="checkbox" id="bacon" name="bacon">
+          <label for="bacon" style="display: inline;">Extra Bacon</label>
+        </div>
+
+        <div>
+          <p><strong><i>Roast Preference:</i></strong></p>
+          <input type="radio" id="light" name="roast" value="light">
+          <label for="light">Light</label>
+          <input type="radio" id="dark" name="roast" value="dark">
+          <label for="dark">Dark</label>
+        </div>
+
+        <div>
+          <label for="specialrequest"><strong>Special Request:</strong></label><br>
+          <textarea id="specialrequest" name="specialrequest" rows="4" cols="50" placeholder="Comment also here"></textarea>
+        </div>
+
+        <input type="submit" value="Go To Checkout">
+      </form>
+    </section>
+  </main>
+  
+  <footer>
+    <p>Made with love by DanielEmiliano</p>
+  </footer>
+</body>
+</html>
